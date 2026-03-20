@@ -143,7 +143,7 @@ Simulates a CPU scheduling system where:
 
 ## 👨‍💻 Author
 
-Mohamed Saifelnasr
+Mohamed Abdelsamea
 
 ---
 
